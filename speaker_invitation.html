@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หนังสือเชิญวิทยากร - โครงการค่ายอบรมหุ่นยนต์ไอโอที</title>
+    <!-- Importing Sarabun font -->
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        @page {
+            size: A4;
+            margin: 2.54cm 2.54cm 2.54cm 2.54cm;
+        }
+
+        body {
+            font-family: 'TH SarabunPSK', 'TH Sarabun New', 'Sarabun', sans-serif;
+            font-size: 16pt;
+            line-height: 1.15;
+            color: #000;
+            background-color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .paper {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 2.54cm;
+            margin: 0 auto;
+            background: white;
+            box-sizing: border-box;
+            position: relative;
+        }
+
+        @media screen {
+            body {
+                background: #f0f0f0;
+                padding: 20px;
+            }
+
+            .paper {
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            }
+        }
+
+        /* Garuda Placeholder */
+        .garuda {
+            text-align: center;
+            height: 3cm;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 0.5cm;
+        }
+
+        .garuda img {
+            height: 3cm;
+            width: auto;
+        }
+
+        .header-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .letter-no {
+            /* Left side */
+        }
+
+        .office-name {
+            /* Right side */
+            text-align: right;
+        }
+
+        .date-section {
+            text-align: center;
+            margin: 1cm 0;
+        }
+
+        .subject-line {
+            margin-bottom: 0.5cm;
+        }
+
+        p {
+            margin-bottom: 0.5rem;
+            text-align: justify;
+            text-indent: 2.5cm;
+            /* Standard indentation for Thai official letters */
+            margin-top: 0;
+        }
+
+        .signature-section {
+            margin-top: 2cm;
+            page-break-inside: avoid;
+            text-align: right;
+            padding-right: 1cm;
+        }
+
+        .signature-name {
+            margin-top: 1cm;
+        }
+
+        .contact-info {
+            margin-top: 3cm;
+            font-size: 14pt;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Letter 1: Mr. Mongkol -->
+    <div class="paper">
+        <div class="garuda">
+            <!-- Placeholder for Garuda image. User can insert image here or print on letterhead -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Garuda_Emblem_of_Thailand.svg/1200px-Garuda_Emblem_of_Thailand.svg.png"
+                alt="ตราครุฑ" style="height: 3cm;">
+        </div>
+
+        <div class="header-info">
+            <div class="letter-no">ที่ ศธ ....................</div>
+            <div class="office-name">
+                โรงเรียนบ้านอาวอย<br>
+                อำเภอขุขันธ์ จังหวัดศรีสะเกษ 33140
+            </div>
+        </div>
+
+        <div class="date-section">
+            15 มกราคม 2569
+        </div>
+
+        <div class="subject-line">
+            <strong>เรื่อง</strong> ขอเชิญเป็นวิทยากร
+        </div>
+
+        <div style="margin-bottom: 0.5cm;">
+            <strong>เรียน</strong> ผู้อำนวยการโรงเรียนบ้านกันทรารมย์
+        </div>
+
+        <p>
+            ด้วยโรงเรียนบ้านอาวอย ได้จัดทำโครงการค่ายอบรมหุ่นยนต์ไอโอที (IoT Robot Training Camp) ประจำปีการศึกษา 2568
+            โดยมีวัตถุประสงค์เพื่อให้นักเรียนมีความรู้ความเข้าใจเกี่ยวกับการสร้างสรรค์นวัตกรรม
+            ผ่านการเขียนโค้ดเพื่อควบคุมอุปกรณ์หุ่นยนต์และระบบ IoT ซึ่งกำหนดจัดกิจกรรมในวันเสาร์ที่ 24 มกราคม 2569 ณ
+            โรงเรียนบ้านอาวอย
+        </p>
+        <p>
+            เพื่อให้การดำเนินโครงการดังกล่าวบรรลุวัตถุประสงค์ ทางโรงเรียนพิจารณาแล้วเห็นว่า <strong>นายมงคล สีเหลือง
+                (ครูชำนาญการพิเศษ)</strong> บุคลากรในสังกัดของท่าน เป็นผู้มีความรู้ ความสามารถ
+            และเชี่ยวชาญในด้านเทคโนโลยีหุ่นยนต์และระบบ IoT เป็นอย่างดียิ่ง
+            จึงใคร่ขออนุญาตเชิญบุคลากรดังกล่าวเพื่อเป็นวิทยากรบรรยายให้ความรู้และฝึกปฏิบัติตามโครงการ ในวันเสาร์ที่ 24
+            มกราคม 2569 เวลา 08.30 - 16.30 น.
+        </p>
+        <p>
+            จึงเรียนมาเพื่อโปรดขอนุเคราะห์บุคลากร และขอขอบคุณมา ณ โอกาสนี้
+        </p>
+
+        <div class="signature-section">
+            ขอแสดงความนับถือ<br><br><br>
+            (นายโอภาส กุลัพบุรี)<br>
+            ผู้อำนวยการโรงเรียนบ้านอาวอย
+        </div>
+
+        <div class="contact-info">
+            ผู้ประสานงานโครงการ<br>
+            นางสาววรรณภา บุญธรรม โทร. 0xx-xxx-xxxx<br>
+            นายกิติศักดิ์ บุญจูง โทร. 0xx-xxx-xxxx
+        </div>
+    </div>
+
+    <!-- Letter 2: Mr. Pattaya -->
+    <div class="paper">
+        <div class="garuda">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Garuda_Emblem_of_Thailand.svg/1200px-Garuda_Emblem_of_Thailand.svg.png"
+                alt="ตราครุฑ" style="height: 3cm;">
+        </div>
+
+        <div class="header-info">
+            <div class="letter-no">ที่ ศธ ....................</div>
+            <div class="office-name">
+                โรงเรียนบ้านอาวอย<br>
+                อำเภอขุขันธ์ จังหวัดศรีสะเกษ 33140
+            </div>
+        </div>
+
+        <div class="date-section">
+            15 มกราคม 2569
+        </div>
+
+        <div class="subject-line">
+            <strong>เรื่อง</strong> ขอเชิญเป็นวิทยากร
+        </div>
+
+        <div style="margin-bottom: 0.5cm;">
+            <strong>เรียน</strong> ผู้อำนวยการโรงเรียนปราสาทเยอร์
+        </div>
+
+        <p>
+            ด้วยโรงเรียนบ้านอาวอย ได้จัดทำโครงการค่ายอบรมหุ่นยนต์ไอโอที (IoT Robot Training Camp) ประจำปีการศึกษา 2568
+            โดยมีวัตถุประสงค์เพื่อให้นักเรียนมีความรู้ความเข้าใจเกี่ยวกับการสร้างสรรค์นวัตกรรม
+            ผ่านการเขียนโค้ดเพื่อควบคุมอุปกรณ์หุ่นยนต์และระบบ IoT ซึ่งกำหนดจัดกิจกรรมในวันเสาร์ที่ 24 มกราคม 2569 ณ
+            โรงเรียนบ้านอาวอย
+        </p>
+        <p>
+            เพื่อให้การดำเนินโครงการดังกล่าวบรรลุวัตถุประสงค์ ทางโรงเรียนพิจารณาแล้วเห็นว่า <strong>นายพัทยา
+                (รองผู้อำนวยการโรงเรียน)</strong> บุคลากรในสังกัดของท่าน เป็นผู้มีความรู้ ความสามารถ
+            และเชี่ยวชาญในด้านเทคโนโลยีหุ่นยนต์และระบบ IoT เป็นอย่างดียิ่ง
+            จึงใคร่ขออนุญาตเชิญบุคลากรดังกล่าวเพื่อเป็นวิทยากรบรรยายให้ความรู้และฝึกปฏิบัติตามโครงการ ในวันเสาร์ที่ 24
+            มกราคม 2569 เวลา 08.30 - 16.30 น.
+        </p>
+        <p>
+            จึงเรียนมาเพื่อโปรดขอนุเคราะห์บุคลากร และขอขอบคุณมา ณ โอกาสนี้
+        </p>
+
+        <div class="signature-section">
+            ขอแสดงความนับถือ<br><br><br>
+            (นายโอภาส กุลัพบุรี)<br>
+            ผู้อำนวยการโรงเรียนบ้านอาวอย
+        </div>
+
+        <div class="contact-info">
+            ผู้ประสานงานโครงการ<br>
+            นางสาววรรณภา บุญธรรม โทร. 0xx-xxx-xxxx<br>
+            นายกิติศักดิ์ บุญจูง โทร. 0xx-xxx-xxxx
+        </div>
+    </div>
+
+</body>
+
+</html>
